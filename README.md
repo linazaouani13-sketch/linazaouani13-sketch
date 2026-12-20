@@ -1,10 +1,6 @@
 <h1 align="center">Hi, I'm Lina 👋</h1>
 <h3 align="center">Computer Science Student | Backend Developer | Building Practical Applications</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=linazaouani13-sketch&color=blue&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/linazaouani13-sketch?style=flat-square" alt="followers" />
-</p>
 
 ---
 
