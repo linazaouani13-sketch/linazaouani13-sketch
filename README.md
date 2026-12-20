@@ -13,7 +13,6 @@
 - 📍 Based in **Algeria**
 
 ### 🛠️ Tech Stack
-### 🛠️ Tech Stack
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,git,docker" />
 </p>
